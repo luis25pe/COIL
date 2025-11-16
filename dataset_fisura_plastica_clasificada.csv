@@ -1,0 +1,501 @@
+﻿id,dias_ultima_inspeccion,temp_ambiente_C,profundidad_mm,aspecto,humedad,columna_ensanchada,Clase
+1,74,6,16,Metal,No,No,B2 Helada temprana leve (plástica)
+2,58,4,24,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+3,18,-7,13,Metal,No,No,B3 Helada temprana moderada (plástica)
+4,89,19,1,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+5,99,13,5,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+6,67,12,22,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+7,38,29,19,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+8,11,22,9,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+9,82,19,8,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+10,85,19,28,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+11,67,36,26,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+12,85,4,20,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+13,97,17,11,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+14,55,-3,8,Metal,Sí,No,B2 Helada temprana leve (plástica)
+15,46,21,19,Metal,No,No,B2 Helada temprana leve (plástica)
+16,87,26,24,Concreto,Sí,Sí,B3 Helada temprana moderada (plástica)
+17,23,27,14,Metal,No,No,B2 Helada temprana leve (plástica)
+18,12,23,0,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+19,5,15,1,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+20,63,2,5,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+21,59,-4,5,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+22,8,26,6,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+23,92,-9,19,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+24,42,34,25,Metal,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+25,2,14,30,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+26,3,2,19,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+27,13,27,2,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+28,58,-6,7,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+29,53,37,20,Asfalto,No,No,B2 Helada temprana leve (plástica)
+30,55,27,5,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+31,67,13,29,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+32,54,-5,18,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+33,27,-2,25,Metal,No,No,B3 Helada temprana moderada (plástica)
+34,96,-3,16,Metal,No,Sí,B2 Helada temprana leve (plástica)
+35,100,11,24,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+36,25,2,29,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+37,83,16,6,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+38,16,25,6,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+39,8,-5,22,Asfalto,Sí,Sí,B4 Helada temprana severa (plástica)
+40,11,23,7,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+41,43,16,14,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+42,91,13,5,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+43,21,0,10,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+44,28,21,9,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+45,51,30,7,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+46,75,29,12,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+47,27,39,27,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+48,1,37,4,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+49,78,2,4,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+50,6,23,15,Metal,No,No,B2 Helada temprana leve (plástica)
+51,90,30,9,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+52,80,-5,16,Concreto,No,No,B2 Helada temprana leve (plástica)
+53,53,31,2,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+54,67,5,25,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+55,10,21,2,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+56,22,3,10,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+57,16,36,29,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+58,43,-2,0,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+59,19,5,0,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+60,68,-7,23,Asfalto,Sí,Sí,B4 Helada temprana severa (plástica)
+61,26,-2,8,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+62,97,22,5,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+63,60,25,8,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+64,87,25,9,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+65,24,23,20,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+66,98,18,11,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+67,92,-5,7,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+68,12,0,28,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+69,52,-4,15,Concreto,Sí,Sí,B3 Helada temprana moderada (plástica)
+70,97,18,25,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+71,67,36,21,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+72,7,23,26,Asfalto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+73,50,19,15,Metal,Sí,No,B2 Helada temprana leve (plástica)
+74,32,12,13,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+75,33,21,6,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+76,18,7,22,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+77,22,31,22,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+78,1,19,15,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+79,86,13,15,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+80,46,30,12,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+81,91,13,14,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+82,30,8,30,Metal,No,No,B3 Helada temprana moderada (plástica)
+83,93,24,20,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+84,2,19,2,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+85,71,9,2,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+86,36,6,12,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+87,83,10,9,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+88,33,17,2,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+89,34,4,14,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+90,36,6,1,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+91,83,13,22,Metal,No,No,B3 Helada temprana moderada (plástica)
+92,52,6,12,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+93,14,23,20,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+94,56,31,29,Metal,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+95,82,37,20,Metal,Sí,No,B2 Helada temprana leve (plástica)
+96,6,13,7,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+97,45,27,4,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+98,97,8,30,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+99,98,37,7,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+100,84,19,23,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+101,48,-4,11,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+102,76,17,19,Metal,Sí,No,B2 Helada temprana leve (plástica)
+103,83,11,22,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+104,93,33,28,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+105,34,24,14,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+106,11,26,14,Metal,No,Sí,B2 Helada temprana leve (plástica)
+107,68,-7,18,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+108,32,0,2,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+109,33,-5,21,Concreto,No,No,B3 Helada temprana moderada (plástica)
+110,87,-5,15,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+111,70,18,12,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+112,33,-6,9,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+113,56,26,12,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+114,70,35,14,Metal,No,No,B2 Helada temprana leve (plástica)
+115,38,27,4,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+116,56,-8,21,Metal,Sí,Sí,B4 Helada temprana severa (plástica)
+117,32,-8,3,Metal,No,No,B2 Helada temprana leve (plástica)
+118,23,35,8,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+119,10,32,8,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+120,52,13,28,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+121,99,17,5,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+122,23,13,20,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+123,60,19,0,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+124,42,-2,23,Concreto,Sí,No,B4 Helada temprana severa (plástica)
+125,51,18,22,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+126,3,37,16,Concreto,No,No,B2 Helada temprana leve (plástica)
+127,67,39,24,Concreto,Sí,Sí,B3 Helada temprana moderada (plástica)
+128,16,0,16,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+129,77,21,8,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+130,9,36,3,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+131,51,28,22,Concreto,Sí,Sí,B3 Helada temprana moderada (plástica)
+132,45,30,20,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+133,97,-3,8,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+134,23,16,10,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+135,80,29,0,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+136,48,26,23,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+137,48,22,4,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+138,70,6,8,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+139,96,29,10,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+140,75,22,26,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+141,44,-6,8,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+142,36,25,1,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+143,62,-3,19,Metal,No,No,B2 Helada temprana leve (plástica)
+144,86,16,21,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+145,69,2,28,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+146,76,21,28,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+147,49,25,2,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+148,28,27,0,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+149,42,-1,8,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+150,92,28,28,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+151,19,-8,3,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+152,98,25,24,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+153,42,-4,7,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+154,45,5,6,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+155,1,22,30,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+156,32,29,17,Metal,No,Sí,B2 Helada temprana leve (plástica)
+157,84,7,12,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+158,60,25,8,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+159,94,-2,4,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+160,69,33,26,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+161,76,10,27,Metal,No,No,B3 Helada temprana moderada (plástica)
+162,8,-9,16,Concreto,No,No,B3 Helada temprana moderada (plástica)
+163,91,35,28,Concreto,No,No,B3 Helada temprana moderada (plástica)
+164,80,-1,27,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+165,56,-6,18,Asfalto,No,No,B2 Helada temprana leve (plástica)
+166,28,-5,25,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+167,68,-2,18,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+168,89,12,13,Asfalto,No,No,B2 Helada temprana leve (plástica)
+169,48,38,20,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+170,68,0,16,Asfalto,No,No,B2 Helada temprana leve (plástica)
+171,56,18,20,Metal,No,Sí,B2 Helada temprana leve (plástica)
+172,8,21,3,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+173,9,40,26,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+174,1,-6,11,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+175,0,37,0,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+176,8,19,15,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+177,64,29,8,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+178,22,18,8,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+179,14,33,6,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+180,52,11,26,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+181,27,11,19,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+182,17,2,25,Metal,No,No,B3 Helada temprana moderada (plástica)
+183,80,14,28,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+184,39,20,6,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+185,53,36,5,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+186,79,8,11,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+187,65,-2,13,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+188,9,29,19,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+189,70,32,8,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+190,10,16,1,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+191,65,1,19,Asfalto,No,No,B2 Helada temprana leve (plástica)
+192,99,-5,19,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+193,4,15,12,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+194,88,13,24,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+195,2,23,15,Metal,No,No,B2 Helada temprana leve (plástica)
+196,100,-10,17,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+197,0,25,17,Concreto,No,No,B2 Helada temprana leve (plástica)
+198,3,9,10,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+199,12,34,18,Metal,No,No,B2 Helada temprana leve (plástica)
+200,28,15,28,Metal,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+201,97,6,20,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+202,91,8,7,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+203,3,-4,16,Metal,No,Sí,B2 Helada temprana leve (plástica)
+204,98,-6,11,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+205,20,36,24,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+206,30,-7,16,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+207,99,-6,24,Concreto,No,No,B3 Helada temprana moderada (plástica)
+208,83,28,22,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+209,39,15,21,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+210,76,-3,22,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+211,65,34,1,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+212,77,7,20,Metal,No,Sí,B2 Helada temprana leve (plástica)
+213,89,39,21,Metal,Sí,Sí,B3 Helada temprana moderada (plástica)
+214,45,40,8,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+215,12,33,20,Metal,No,Sí,B2 Helada temprana leve (plástica)
+216,24,28,23,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+217,48,-1,22,Metal,No,Sí,B3 Helada temprana moderada (plástica)
+218,53,-5,4,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+219,9,40,1,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+220,43,8,18,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+221,4,21,20,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+222,29,27,20,Asfalto,No,No,B2 Helada temprana leve (plástica)
+223,100,30,27,Asfalto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+224,91,5,1,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+225,42,8,3,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+226,42,-2,30,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+227,69,9,26,Concreto,No,No,B3 Helada temprana moderada (plástica)
+228,8,34,21,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+229,71,34,5,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+230,44,6,0,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+231,88,34,21,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+232,72,15,23,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+233,52,10,5,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+234,95,28,23,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+235,62,24,11,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+236,67,37,23,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+237,60,-2,18,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+238,22,15,15,Metal,No,No,B2 Helada temprana leve (plástica)
+239,2,23,8,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+240,98,18,10,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+241,61,36,7,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+242,1,12,20,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+243,14,5,1,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+244,30,40,11,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+245,7,27,14,Metal,No,No,B2 Helada temprana leve (plástica)
+246,50,-10,19,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+247,35,1,8,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+248,14,24,28,Metal,No,No,B3 Helada temprana moderada (plástica)
+249,33,24,8,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+250,61,9,30,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+251,15,-1,7,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+252,20,16,16,Metal,Sí,No,B2 Helada temprana leve (plástica)
+253,95,1,4,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+254,5,27,25,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+255,84,25,20,Metal,No,No,B2 Helada temprana leve (plástica)
+256,11,26,26,Metal,No,No,B3 Helada temprana moderada (plástica)
+257,36,-4,0,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+258,26,-3,12,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+259,76,32,13,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+260,29,8,11,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+261,23,29,7,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+262,41,31,27,Concreto,No,No,B3 Helada temprana moderada (plástica)
+263,92,-3,10,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+264,14,26,9,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+265,34,24,19,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+266,55,-1,28,Asfalto,Sí,No,B4 Helada temprana severa (plástica)
+267,38,27,26,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+268,42,5,14,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+269,74,36,30,Asfalto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+270,63,23,4,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+271,93,6,16,Metal,Sí,No,B2 Helada temprana leve (plástica)
+272,48,35,29,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+273,26,5,4,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+274,50,-3,25,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+275,55,15,23,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+276,10,28,0,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+277,62,-7,9,Asfalto,No,No,B2 Helada temprana leve (plástica)
+278,65,22,14,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+279,10,-7,12,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+280,19,38,14,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+281,28,-2,14,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+282,46,15,27,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+283,91,0,0,Metal,Sí,No,B2 Helada temprana leve (plástica)
+284,28,38,11,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+285,42,26,21,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+286,5,5,10,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+287,30,9,25,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+288,87,7,18,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+289,84,0,5,Metal,Sí,No,B2 Helada temprana leve (plástica)
+290,76,31,5,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+291,12,-6,7,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+292,35,1,19,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+293,93,35,9,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+294,90,18,1,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+295,69,33,16,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+296,66,12,14,Metal,Sí,No,B2 Helada temprana leve (plástica)
+297,39,1,29,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+298,100,1,14,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+299,77,31,6,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+300,65,-5,14,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+301,85,-1,12,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+302,44,8,3,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+303,11,9,7,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+304,18,3,29,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+305,47,17,6,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+306,20,14,27,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+307,60,35,1,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+308,51,13,20,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+309,53,-8,12,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+310,10,13,10,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+311,82,-10,26,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+312,32,-8,7,Metal,No,No,B2 Helada temprana leve (plástica)
+313,74,-1,28,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+314,29,13,24,Concreto,Sí,Sí,B3 Helada temprana moderada (plástica)
+315,47,2,20,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+316,92,-2,1,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+317,61,19,3,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+318,48,19,26,Asfalto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+319,74,40,12,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+320,100,10,28,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+321,98,-3,24,Concreto,No,No,B3 Helada temprana moderada (plástica)
+322,73,-6,5,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+323,5,2,30,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+324,39,37,1,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+325,65,9,15,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+326,8,-10,14,Concreto,No,No,B3 Helada temprana moderada (plástica)
+327,28,-10,29,Asfalto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+328,24,32,9,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+329,29,31,23,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+330,49,31,19,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+331,69,5,3,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+332,46,11,23,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+333,88,30,28,Metal,No,No,B3 Helada temprana moderada (plástica)
+334,41,19,1,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+335,65,28,25,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+336,15,32,5,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+337,31,25,15,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+338,75,14,26,Asfalto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+339,41,19,19,Metal,No,Sí,B2 Helada temprana leve (plástica)
+340,22,15,15,Concreto,No,No,B2 Helada temprana leve (plástica)
+341,31,-9,30,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+342,44,18,14,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+343,28,4,3,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+344,93,39,5,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+345,18,-1,28,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+346,27,12,17,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+347,74,30,6,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+348,90,15,29,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+349,53,35,5,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+350,88,26,27,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+351,5,17,23,Metal,No,No,B3 Helada temprana moderada (plástica)
+352,80,4,30,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+353,29,6,15,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+354,4,32,28,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+355,75,7,13,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+356,0,5,29,Concreto,No,No,B3 Helada temprana moderada (plástica)
+357,69,11,18,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+358,19,3,29,Metal,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+359,22,38,16,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+360,44,25,1,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+361,92,5,16,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+362,29,1,25,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+363,71,31,12,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+364,36,30,27,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+365,96,11,6,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+366,51,-8,22,Metal,Sí,No,B4 Helada temprana severa (plástica)
+367,45,11,9,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+368,64,0,18,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+369,65,6,19,Asfalto,Sí,No,B2 Helada temprana leve (plástica)
+370,66,18,13,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+371,96,5,10,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+372,91,25,0,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+373,75,3,30,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+374,88,-1,25,Asfalto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+375,92,31,14,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+376,53,3,21,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+377,47,32,10,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+378,36,15,27,Metal,No,No,B3 Helada temprana moderada (plástica)
+379,71,35,13,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+380,0,12,14,Metal,Sí,No,B2 Helada temprana leve (plástica)
+381,0,25,16,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+382,56,3,12,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+383,13,-3,8,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+384,68,-9,9,Concreto,No,No,B2 Helada temprana leve (plástica)
+385,16,40,15,Asfalto,No,No,B2 Helada temprana leve (plástica)
+386,84,30,11,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+387,91,-5,17,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+388,25,27,24,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+389,74,0,6,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+390,57,24,16,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+391,9,-5,14,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+392,74,25,12,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+393,66,21,14,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+394,1,15,14,Metal,No,Sí,B2 Helada temprana leve (plástica)
+395,48,25,24,Metal,Sí,Sí,B3 Helada temprana moderada (plástica)
+396,99,31,17,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+397,38,23,24,Concreto,No,Sí,B3 Helada temprana moderada (plástica)
+398,33,14,13,Metal,No,Sí,B2 Helada temprana leve (plástica)
+399,35,10,22,Metal,No,Sí,B3 Helada temprana moderada (plástica)
+400,80,1,14,Concreto,No,No,B2 Helada temprana leve (plástica)
+401,70,7,22,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+402,94,-7,25,Metal,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+403,18,18,30,Asfalto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+404,15,33,4,Concreto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+405,48,33,3,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+406,45,27,2,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+407,89,23,11,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+408,17,6,23,Asfalto,Sí,Sí,B3 Helada temprana moderada (plástica)
+409,79,39,30,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+410,78,39,29,Concreto,No,No,B3 Helada temprana moderada (plástica)
+411,33,-8,11,Metal,No,Sí,B2 Helada temprana leve (plástica)
+412,68,7,14,Concreto,Sí,Sí,B2 Helada temprana leve (plástica)
+413,100,18,2,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+414,4,23,22,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+415,40,4,4,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+416,14,5,12,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+417,7,32,28,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+418,84,27,26,Concreto,No,No,B3 Helada temprana moderada (plástica)
+419,34,30,13,Asfalto,No,No,B2 Helada temprana leve (plástica)
+420,78,40,8,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+421,88,27,26,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+422,6,16,29,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+423,38,34,25,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+424,10,-8,28,Metal,Sí,No,B4 Helada temprana severa (plástica)
+425,49,36,19,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+426,31,25,2,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+427,98,-6,5,Metal,Sí,Sí,B2 Helada temprana leve (plástica)
+428,32,28,1,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+429,58,-10,1,Metal,Sí,No,B2 Helada temprana leve (plástica)
+430,75,-9,28,Metal,No,No,B4 Helada temprana severa (plástica)
+431,86,7,18,Asfalto,Sí,Sí,B2 Helada temprana leve (plástica)
+432,6,40,22,Metal,No,No,B3 Helada temprana moderada (plástica)
+433,29,34,28,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+434,99,19,23,Metal,No,Sí,B3 Helada temprana moderada (plástica)
+435,57,14,19,Metal,Sí,No,B2 Helada temprana leve (plástica)
+436,77,29,21,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+437,33,22,18,Asfalto,No,Sí,B2 Helada temprana leve (plástica)
+438,71,24,28,Metal,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+439,44,1,26,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+440,23,-7,29,Concreto,Sí,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+441,43,17,10,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
+442,84,3,23,Concreto,Sí,Sí,B3 Helada temprana moderada (plástica)
+443,85,28,4,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+444,92,10,7,Asfalto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+445,33,38,7,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+446,63,34,17,Metal,Sí,No,B2 Helada temprana leve (plástica)
+447,62,19,2,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+448,61,31,28,Metal,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+449,0,31,17,Metal,Sí,No,B2 Helada temprana leve (plástica)
+450,63,8,4,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+451,78,19,15,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+452,52,-6,14,Metal,Sí,Sí,B3 Helada temprana moderada (plástica)
+453,31,14,21,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+454,32,16,4,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+455,85,39,12,Asfalto,No,No,"B1 Micro-superficial (plástica, leve)"
+456,46,28,15,Metal,Sí,No,B2 Helada temprana leve (plástica)
+457,35,18,10,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+458,47,23,16,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+459,11,2,9,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+460,23,21,3,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+461,56,39,24,Concreto,No,No,B3 Helada temprana moderada (plástica)
+462,36,3,12,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+463,57,24,25,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+464,90,27,26,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+465,1,21,12,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+466,57,9,9,Metal,Sí,No,"B1 Micro-superficial (plástica, leve)"
+467,44,6,14,Metal,No,No,B2 Helada temprana leve (plástica)
+468,4,22,15,Asfalto,No,No,B2 Helada temprana leve (plástica)
+469,34,37,7,Concreto,Sí,No,"B1 Micro-superficial (plástica, leve)"
+470,94,24,15,Concreto,No,No,B2 Helada temprana leve (plástica)
+471,48,0,5,Asfalto,No,Sí,"B1 Micro-superficial (plástica, leve)"
+472,39,19,14,Asfalto,No,No,B2 Helada temprana leve (plástica)
+473,94,-4,20,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+474,93,10,23,Asfalto,No,Sí,B3 Helada temprana moderada (plástica)
+475,57,36,3,Metal,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+476,68,-3,0,Metal,No,No,"B1 Micro-superficial (plástica, leve)"
+477,97,19,28,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+478,2,19,22,Metal,No,Sí,B3 Helada temprana moderada (plástica)
+479,97,22,28,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+480,46,13,10,Concreto,No,No,"B1 Micro-superficial (plástica, leve)"
+481,91,25,12,Asfalto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+482,81,-6,15,Concreto,No,No,B2 Helada temprana leve (plástica)
+483,34,15,22,Asfalto,Sí,No,B3 Helada temprana moderada (plástica)
+484,22,6,26,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+485,7,0,19,Metal,No,Sí,B2 Helada temprana leve (plástica)
+486,88,0,8,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+487,52,32,10,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+488,54,1,30,Concreto,No,Sí,C1 Compresión incipiente (aplastamiento/ensanchamiento)
+489,92,39,29,Concreto,Sí,No,B3 Helada temprana moderada (plástica)
+490,27,-2,26,Concreto,No,No,B3 Helada temprana moderada (plástica)
+491,85,-10,21,Asfalto,Sí,Sí,B4 Helada temprana severa (plástica)
+492,54,22,5,Concreto,Sí,Sí,"B1 Micro-superficial (plástica, leve)"
+493,96,5,17,Concreto,Sí,No,B2 Helada temprana leve (plástica)
+494,66,8,26,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+495,60,-10,7,Concreto,No,Sí,B2 Helada temprana leve (plástica)
+496,30,27,30,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+497,98,38,29,Metal,Sí,No,B3 Helada temprana moderada (plástica)
+498,66,22,14,Metal,Sí,No,B2 Helada temprana leve (plástica)
+499,90,5,30,Asfalto,No,No,B3 Helada temprana moderada (plástica)
+500,14,22,1,Metal,No,Sí,"B1 Micro-superficial (plástica, leve)"
